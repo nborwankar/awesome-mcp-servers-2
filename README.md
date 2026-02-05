@@ -1527,6 +1527,7 @@ Servers that provide core MCP functionalities like proxying, aggregation, hostin
 - [maxsloef/loom-mcp](https://github.com/maxsloef/loom-mcp): this is a TypeScript-based MCP server that implements a simple loom and makes it available for Claude to use.
 - [edanyal/mcp-client](https://github.com/edanyal/mcp-client): Typescript mcp client library.
 - [adamwattis/mcp-proxy-server](https://github.com/adamwattis/mcp-proxy-server): An MCP proxy server that aggregates and serves multiple MCP resource servers through a single interface
+- [beycom/onetool](https://github.com/beycom/onetool): One MCP server, 100+ tools. Code-based tool calling eliminates tool tax and context rot — 96% fewer tokens, 24× lower cost. Includes Brave, Gemini, Context7, Chrome DevTools, Excel, File Ops, Database.
 - [jonpojonpo/comfy-ui-mcp-server](https://github.com/jonpojonpo/comfy-ui-mcp-server): what it says on the tin
 - [QuantGeekDev/docker-mcp](https://github.com/QuantGeekDev/docker-mcp): A docker MCP Server (modelcontextprotocol)
 - [lightconetech/mcp-gateway](https://github.com/lightconetech/mcp-gateway): A gateway demo for MCP SSE Server
