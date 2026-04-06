@@ -1007,6 +1007,7 @@ Servers enhancing developer workflows, integrating with IDEs, accessing document
 - [bsmi021/mcp-npm_docs-server](https://github.com/bsmi021/mcp-npm_docs-server): An MCP server that provides a tool to fetch metadata and documentation (including README content) for NPM packages, using a local cache to improve performance.
 - [hijaz/postmancer](https://github.com/hijaz/postmancer): An experimental MCP server Rest Client intended to be a replacement of tools postman & insomnia
 - [sellisd/roomodes](https://github.com/sellisd/roomodes): custom modes for agile software development with roo code
+- [botoi-com/botoi](https://github.com/botoi-com/botoi): 150+ developer utility APIs via MCP. Hashing, encoding, DNS lookup, IP geolocation, QR codes, JWT tools, URL shortening, email validation, screenshot capture, and more.
 
 
 ## 📁 <a name="filesystems"></a>Filesystems
