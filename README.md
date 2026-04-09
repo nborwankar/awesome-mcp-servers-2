@@ -591,6 +591,7 @@ Servers for interacting with email, chat platforms, SMS, or notification service
 - [qpd-v/mcp-communicator-telegram](https://github.com/qpd-v/mcp-communicator-telegram): An MCP server that enables communication with users through Telegram. This server provides a tool to ask questions to users and receive their responses via a Telegram bot.
 - [reminia/zendesk-mcp-server](https://github.com/reminia/zendesk-mcp-server): A Model Context Protocol server for Zendesk
 - [fabian1710/mcp-intercom](https://github.com/fabian1710/mcp-intercom): MCP server for Intercom chat integration
+- [igptai/igpt-mcp](https://github.com/igptai): Context Intelligence API for email and documents. Returns structured, cited answers from connected email threads, attachments, and Google Drive docs in one API call. Remote server: https://mcp.igpt.ai
 - [epaproditus/google-workspace-mcp-server](https://github.com/epaproditus/google-workspace-mcp-server): A Model Context Protocol server for Google Workspace integration (Gmail and Calendar)
 - [juecd/programmable-email](https://github.com/juecd/programmable-email): MCP server for Gmail
 - [GongRzhe/Gmail-MCP-Server](https://github.com/GongRzhe/Gmail-MCP-Server): A Model Context Protocol (MCP) server for Gmail integration in Claude Desktop with auto authentication support. This server enables AI assistants to manage Gmail through natural language interactions.
