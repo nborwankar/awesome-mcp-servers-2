@@ -1063,6 +1063,7 @@ Servers dealing with financial data, stock markets, cryptocurrency exchanges/dat
 
 - [huahuayu/1scan](https://github.com/huahuayu/1scan): A unified API gateway for integrating multiple etherscan-like blockchain explorer APIs with Model Context Protocol (MCP) support for AI assistants.
 - [calvernaz/alphavantage](https://github.com/calvernaz/alphavantage): A MCP server for the stock market data API, Alphavantage API.
+- [depixapp/depix-mcp](https://github.com/depixapp/depix-mcp): Non-custodial Pix payment gateway on the Liquid Network — an AI agent creates checkouts and products, reads transaction status, and manages support tickets. Remote at mcp.depixapp.com/mcp or `npx -y @depixapp/mcp`.
 - [9nate-drake/mcp-yfinance](https://github.com/9nate-drake/mcp-yfinance): MCP Server for fething yfinance financial data into Claude Desktop
 - [QuantGeekDev/coincap-mcp](https://github.com/QuantGeekDev/coincap-mcp): A coincap mcp server to access crypto data from coincap API
 - [Emir-Danisik/polygon-MCP](https://github.com/Emir-Danisik/polygon-MCP): Claude Polygon.io MCP 
