@@ -76,6 +76,7 @@ Servers integrating with other AI models, AI platforms, RAG tools, prompt manage
 - [Text2Go/ai-humanizer-mcp-server](https://github.com/Text2Go/ai-humanizer-mcp-server): A powerful Model Context Protocol (MCP) server that helps refine AI-generated content to sound more natural and human-like. Built with advanced AI detection and text enhancement capabilities.
 - [supabase-community/supabase-mcp](https://github.com/supabase-community/supabase-mcp): Connect Supabase to your AI assistants
 - [heltonteixeira/openrouterai](https://github.com/heltonteixeira/openrouterai): MCP server for OpenRouter.ai integration
+- [mrrlin-dev/external-agents](https://github.com/mrrlin-dev/external-agents): Single MCP server routes across LLM providers for lower cost, larger effective token budget, and fewer rate limits
 - [SecretiveShell/MCP-wolfram-alpha](https://github.com/SecretiveShell/MCP-wolfram-alpha): Connect your chat repl to wolfram alpha computational intelligence
 - [heltonteixeira/ragdocs](https://github.com/heltonteixeira/ragdocs): MCP server for RAG-based document search and management
 - [ausboss/mcp-ollama-agent](https://github.com/ausboss/mcp-ollama-agent): A TypeScript example showcasing the integration of Ollama with the Model Context Protocol (MCP) servers. This project provides an interactive command-line interface for an AI agent that can utilize the tools from multiple MCP Servers..
