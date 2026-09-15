@@ -1196,6 +1196,7 @@ Servers dealing with financial data, stock markets, cryptocurrency exchanges/dat
 - [ordiscan/ordiscan-mcp](https://github.com/ordiscan/ordiscan-mcp): An MCP server for getting information about Ordinals and Runes on Bitcoin
 - [Fewsats/amazon-mcp](https://github.com/Fewsats/amazon-mcp): Amazon MCP server to search & buy products using the L402
 - [ciri/ibkr-mcp-ts](https://github.com/ciri/ibkr-mcp-ts): IBKR MCP using typescript.
+- [Ulule MCP](https://developers.ulule.com/docs/mcp): OAuth 2.1-protected MCP server for the Ulule crowdfunding platform, letting AI assistants manage projects, proposals and news updates on behalf of authenticated users.
 
 
 ## 🎮 <a name="gaming"></a>Gaming
