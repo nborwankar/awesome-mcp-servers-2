@@ -310,6 +310,7 @@ Servers interacting with APIs for museums, media databases, image/video hosting,
 - [infinitimeless/radiofrance-podcast-explorer-mcp](https://github.com/infinitimeless/radiofrance-podcast-explorer-mcp): A Model Control Protocol (MCP) server for exploring and accessing Radio France podcasts and audio content.
 - [ScuffedEpoch/TINS-MCP](https://github.com/ScuffedEpoch/TINS-MCP): Media Context Protocol TINS | Software from Readme.md
 - [ddhar1/lastfm_mcp](https://github.com/ddhar1/lastfm_mcp): MCP so that Claude can interact with data from last.fm
+- [Tagshop-Team/mcp](https://github.com/Tagshop-Team/mcp): Remote MCP server (https://tagshop.ai/mcp, OAuth) for Tagshop AI to generate images, videos, voiceovers and talking avatar videos with 27+ models and 360+ avatars
 
 
 ## 🌐 <a name="browser-automation--web-scraping"></a>Browser Automation & Web Scraping
